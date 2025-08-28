@@ -1,0 +1,2 @@
+bool setupCommunication();
+bool setupSensor();
